@@ -1,0 +1,83 @@
+.fare-summary {
+    display: flex;
+    align-items: center;
+    background: var(--fare-gradient);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4) var(--space-5);
+    margin-bottom: var(--space-4);
+    color: white;
+}
+
+.fare-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding-right: var(--space-6);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.fare-section.return {
+    padding-left: var(--space-6);
+}
+
+.fare-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-size-sm);
+}
+
+.fare-label {
+    font-weight: 500;
+}
+
+.fare-airline {
+    opacity: 0.8;
+}
+
+.fare-times {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.fare-times .time {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+}
+
+.fare-times .arrow {
+    opacity: 0.6;
+}
+
+.fare-amount {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+}
+
+.fare-total {
+    margin-left: auto;
+    text-align: right;
+}
+
+.total-label {
+    font-size: var(--font-size-sm);
+    opacity: 0.8;
+    margin-bottom: var(--space-1);
+}
+
+.total-amount {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2);
+}
+
+.total-text {
+    font-size: var(--font-size-sm);
+    opacity: 0.8;
+}
+
+.total-value {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+}

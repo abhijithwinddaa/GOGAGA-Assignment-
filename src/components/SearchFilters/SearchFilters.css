@@ -1,0 +1,153 @@
+.search-filters {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+.filter-row {
+    display: flex;
+    align-items: flex-end;
+    gap: var(--space-4);
+}
+
+.filter-row.secondary {
+    margin-top: var(--space-4);
+    align-items: center;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.filter-group.destination {
+    flex: 2;
+}
+
+.filter-group.date {
+    flex: 1;
+}
+
+.filter-group.passengers {
+    flex: 1.5;
+}
+
+.filter-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.filter-input {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.filter-input input {
+    width: 100%;
+    padding: var(--space-2) var(--space-3);
+    padding-right: var(--space-8);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
+    background-color: var(--bg-white);
+    transition: border-color 0.2s;
+}
+
+.filter-input input:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+}
+
+.filter-input input::placeholder {
+    color: var(--text-light);
+}
+
+.input-icon {
+    position: absolute;
+    right: var(--space-3);
+    color: var(--text-muted);
+    font-size: var(--font-size-xs);
+    pointer-events: none;
+}
+
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: var(--primary-blue);
+    color: white;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-lg);
+    transition: background-color 0.2s;
+    flex-shrink: 0;
+}
+
+.search-btn:hover {
+    background-color: var(--primary-blue-dark);
+}
+
+.hotel-standard {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.hotel-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.star-buttons {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.star-btn {
+    padding: var(--space-1) var(--space-3);
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    background-color: var(--bg-gray-100);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    transition: all 0.2s;
+}
+
+.star-btn:hover {
+    border-color: var(--primary-blue);
+}
+
+.star-btn.active {
+    background-color: var(--sidebar-bg);
+    color: white;
+    border-color: var(--sidebar-bg);
+}
+
+.addons {
+    display: flex;
+    gap: var(--space-4);
+    margin-left: var(--space-6);
+}
+
+.addon-checkbox {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.addon-checkbox input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary-blue);
+}

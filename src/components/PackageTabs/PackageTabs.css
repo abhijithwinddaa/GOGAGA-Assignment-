@@ -1,0 +1,26 @@
+.package-tabs {
+    display: flex;
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 0;
+}
+
+.package-tab {
+    padding: var(--space-3) 0;
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--text-muted);
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    transition: all 0.2s;
+}
+
+.package-tab:hover {
+    color: var(--text-primary);
+}
+
+.package-tab.active {
+    color: var(--text-primary);
+    border-bottom-color: var(--text-primary);
+}

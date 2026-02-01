@@ -1,0 +1,224 @@
+.flight-card {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: var(--space-3);
+    transition: all 0.2s;
+}
+
+.flight-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.flight-card.selected {
+    border-color: var(--primary-blue);
+    background-color: #f8faff;
+}
+
+.flight-card-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.flight-checkbox input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary-blue);
+}
+
+.airline-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-width: 120px;
+}
+
+.airline-logo {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.airline-logo.air-india {
+    color: var(--air-india-red);
+}
+
+.airline-logo.indigo {
+    color: var(--indigo-blue);
+}
+
+.airline-logo.star-air {
+    color: var(--star-air-orange);
+}
+
+.airline-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.airline-name {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.flight-code {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+.flight-timing {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    flex: 1;
+}
+
+.departure-time,
+.arrival-time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.departure-time .time,
+.arrival-time .time {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.departure-time .airport,
+.arrival-time .airport {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+.duration-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.duration-badge {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    background-color: var(--bg-gray-100);
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--radius-sm);
+}
+
+.stops {
+    font-size: 10px;
+    color: var(--text-light);
+}
+
+.flight-card-body {
+    padding-top: var(--space-3);
+}
+
+.fare-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-2);
+    flex-wrap: wrap;
+}
+
+.fare-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+}
+
+.fare-label.total {
+    margin-left: var(--space-2);
+    color: var(--success);
+}
+
+.fare-price {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.fare-price.total {
+    color: var(--success);
+}
+
+.fare-checkbox input {
+    width: 14px;
+    height: 14px;
+    margin: 0 var(--space-1);
+}
+
+.sale-badge {
+    font-size: 10px;
+    font-weight: 500;
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 0.125rem 0.375rem;
+    border-radius: var(--radius-sm);
+}
+
+.seal-badge {
+    font-size: 10px;
+    font-weight: 500;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 0.125rem 0.375rem;
+    border-radius: var(--radius-sm);
+}
+
+.dynamic-badge {
+    font-size: 10px;
+    font-weight: 500;
+    background-color: #d1fae5;
+    color: #065f46;
+    padding: 0.125rem 0.375rem;
+    border-radius: var(--radius-sm);
+}
+
+.flight-features {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+.feature-icon {
+    font-size: 12px;
+}
+
+.feature.refundable {
+    color: var(--success);
+}
+
+.rules-btn {
+    font-size: var(--font-size-xs);
+    color: var(--primary-blue);
+    padding: var(--space-1) var(--space-2);
+    border: 1px solid var(--primary-blue);
+    border-radius: var(--radius-sm);
+    background-color: transparent;
+    transition: all 0.2s;
+}
+
+.rules-btn:hover {
+    background-color: var(--primary-blue);
+    color: white;
+}

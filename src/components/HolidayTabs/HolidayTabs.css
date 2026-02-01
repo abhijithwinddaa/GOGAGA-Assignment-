@@ -1,0 +1,26 @@
+.holiday-tabs {
+    display: inline-flex;
+    background-color: var(--bg-gray-100);
+    border-radius: var(--radius-lg);
+    padding: var(--space-1);
+    margin-bottom: var(--space-4);
+}
+
+.holiday-tab {
+    padding: var(--space-2) var(--space-5);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--text-muted);
+    border-radius: var(--radius-md);
+    transition: all 0.2s;
+}
+
+.holiday-tab:hover {
+    color: var(--text-primary);
+}
+
+.holiday-tab.active {
+    background-color: var(--sidebar-bg);
+    color: white;
+    box-shadow: var(--shadow-sm);
+}
